@@ -1,3 +1,11 @@
+## 1.4.2 (2025-06-13)
+### New
+- The ability to tokenize a card utilizing the new tokenizeCard() function. The token returned will be usable on the same merchant via the Clover Ecomm API. See https://docs.clover.com/dev/reference/createcharge or contact your Developer Representative for details on using these tokens.
+
+### Fixes
+- Minor bug fixes
+- Updated iOSDFULibrary to NordicDFU 4.16.0 (name change + version upgrade) in order to address a sub-dependency (ZipFoundation) issue patched in a later version of that library.
+  
 ## 1.3 (2024-10-21)
 ### New
 - The ability to increment a non-final, uncaptured transaction (also known as a pre-authorization). This feature is dependent on merchant configuration and card issuer support. 
