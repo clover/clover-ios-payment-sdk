@@ -10,6 +10,16 @@
 - This release is designed to be drop in compatible with your existing code integrating version 1.4.1, minimizing any issues you may have incorporating this important release.
 - It is important that you update to the 1.5.0 SDK as soon as you are able.
   
+## 1.4.4 (2026-02-23)
+### New
+- No new features, this is a maintenance release only.
+
+### Fixes
+- No fixes, this is maintenance release only.
+
+### Dependency Updates
+- Updated RxSwift and RxCocoa to 6.8.0.
+  
 ## 1.4.2 (2025-06-13)
 ### New
 - The ability to tokenize a card utilizing the new tokenizeCard() function. The token returned will be usable on the same merchant via the Clover Ecomm API. See https://docs.clover.com/dev/reference/createcharge or contact your Developer Representative for details on using these tokens.
