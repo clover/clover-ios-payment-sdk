@@ -1,3 +1,30 @@
+## 1.5.2 (2026-12-01)
+### New feature
+- No new features, this is a maintenance and bug fix release.
+
+### Fixes
+- Fixed an issue where Visa contactless tap tokenization readers could fail with `"Missing Expiry on Card Data"`.
+- Fixed an issue where contactless transactions exceeding the contactless transaction limit surfaced an unhandled UUID error instead of prompting to insert the card.
+- Improved payment processing reliability and auto-void handling for network timeouts and early card removals.
+- Fixed an issue where transactions could occasionally hang under certain network conditions.
+- Miscellaneous bug fixes and stability improvements.
+
+### Platform & Dependency Updates
+- Updated minimum iOS deployment target from iOS `14.0` to iOS `15.0` (required by Xcode 27 / Apple's deprecation of iOS 14).
+
+### Note for CocoaPods Integrators (Xcode 27+)
+If you build with Xcode 27+ and see deployment target errors for transitive pods (`RxSwift`, `RxCocoa`, `NordicDFU`, `ZIPFoundation`), add the following `post_install` hook to your `Podfile`:
+
+```ruby
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+    end
+  end
+end
+```
+
 ## 1.5.0 (2026-08-06)
 ### New
 - Support for new a new revision of the Go 3 Readers coming soon.
